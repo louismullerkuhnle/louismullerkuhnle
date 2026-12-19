@@ -1,7 +1,27 @@
 {
   "login": "louismullerkuhnle",
   "name": "Louis Muller-Kuhnle",
-  "role": "Administrateur systèmes & réseaux, Strasbourg",
-  "hostname": "SRV-LMK-01",
-  "blog": "https://louis-mullerkuhnle.fr/blog"
+  "role": "Administrateur systèmes & réseaux",
+  "place": "Strasbourg",
+  "blog": "https://louis-mullerkuhnle.fr/blog",
+  "projects": [
+    {
+      "title": "Homelab Proxmox",
+      "desc": "Un mini-PC, plus de quinze services en Docker et LXC, des VLAN sur UniFi et un accès distant par Cloudflare Tunnels.",
+      "stack": "Proxmox, Docker, LXC, UniFi",
+      "link": "https://github.com/louismullerkuhnle/homelab"
+    },
+    {
+      "title": "Migration PRTG vers Zabbix",
+      "desc": "Plus de 3 000 capteurs repris sur un Zabbix hébergé dans Azure, avec un proxy interne et une intégration HaloPSA.",
+      "stack": "Zabbix, Azure, SNMP, HaloPSA",
+      "link": "https://louis-mullerkuhnle.fr/projets/migration-prtg-zabbix-3-000-capteurs"
+    },
+    {
+      "title": "Site Obienhêtre",
+      "desc": "Refonte et hébergement du site d'une praticienne bien-être, servi depuis mon lab.",
+      "stack": "Next.js, PostgreSQL, Docker",
+      "link": "https://louis-mullerkuhnle.fr/projets/site-internet-obienhetre"
+    }
+  ]
 }
