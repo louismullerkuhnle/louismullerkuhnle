@@ -1,6 +1,6 @@
 {
   "calendar": {
-    "total": 611,
+    "total": 612,
     "days": [
       {
         "date": "2025-12-14",
@@ -1484,29 +1484,19 @@
       },
       {
         "date": "2026-12-19",
-        "n": 12
+        "n": 13
       }
     ]
-  },
-  "repos": {
-    "homelab": {
-      "stars": 0,
-      "pushed": "2026-10-31T13:03:19Z",
-      "lang": "Shell",
-      "url": "https://github.com/louismullerkuhnle/homelab"
-    }
   },
   "blog": [
     {
       "url": "https://louis-mullerkuhnle.fr/blog/fable-5-ce-que-change-le-premier-modele-mythos",
       "title": "Fable 5 : ce que change le premier modèle Mythos",
-      "desc": "Anthropic vient de lancer Claude Fable 5, le premier modèle de sa nouvelle classe « Mythos » — un palier de puissance tel qu'il sort avec des garde-fous de cybersécurité intégrés dès le premier jour. Petit tour d'horizon de ce que ça change, et pourquoi ça vaut le coup de s'y arrêter.",
       "date": "2026-06-10"
     },
     {
       "url": "https://louis-mullerkuhnle.fr/blog/lxc-ou-vm-sur-proxmox-lequel-choisir",
       "title": "LXC ou VM sur Proxmox : lequel choisir ?",
-      "desc": "LXC ou VM ? C'est la question qu'on se pose dès qu'on déploie son premier service sur Proxmox. Les deux font tourner ce que tu veux, mais pas de la même façon ni au même prix. Petit guide pour choisir sans se prendre la tête.",
       "date": "2026-06-10"
     }
   ]

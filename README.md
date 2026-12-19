@@ -1,55 +1,31 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Louis Muller-Kuhnle : systèmes & réseaux, supervision, homelab"/>
-</p>
+<img src="assets/rack.svg" width="100%" alt="Louis Muller-Kuhnle, administrateur systèmes et réseaux à Strasbourg. Les baies de disques montrent mes sept derniers jours, le panneau de brassage mes 52 dernières semaines de contributions."/>
 
-<p align="center">
-  <a href="https://louis-mullerkuhnle.fr">Portfolio</a> ·
-  <a href="https://louis-mullerkuhnle.fr/blog">Blog</a> ·
-  <a href="https://www.linkedin.com/in/louis-muller-kuhnle-62b72628b">LinkedIn</a> ·
-  <a href="https://louis-mullerkuhnle.fr/cv">CV</a> ·
-  <a href="https://louis-mullerkuhnle.fr/#contact">Contact</a>
-</p>
-
-Je supervise, sécurise et administre des infrastructures. En alternance chez Entela (Entzheim) et en Master Manager en Ingénierie Informatique au CCI Campus Strasbourg, je passe mes journées entre Windows Server, Active Directory et Zabbix, et mes soirées sur mon homelab Proxmox, qui héberge entre autres le site que vous venez peut-être de visiter. Certifié Cisco CyberOps Associate.
+J'administre, supervise et sécurise des infrastructures. En alternance chez Entela, à Entzheim, je prépare un master Manager en ingénierie informatique au CCI Campus Strasbourg. Le soir, je fais tourner mon propre lab sous Proxmox, qui héberge aussi [mon site](https://louis-mullerkuhnle.fr). Certifié Cisco CyberOps Associate.
 
 ## Projets
 
-<!-- PROJECTS:START -->
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/louismullerkuhnle/homelab"><img src="assets/card-1.svg" width="100%" alt="Homelab Proxmox"/></a></td>
-<td width="50%"><a href="https://louis-mullerkuhnle.fr/projets/migration-prtg-zabbix-3-000-capteurs"><img src="assets/card-2.svg" width="100%" alt="Migration PRTG → Zabbix"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://louis-mullerkuhnle.fr/projets/site-internet-obienhetre"><img src="assets/card-3.svg" width="100%" alt="Site Obienhêtre"/></a></td>
-<td width="50%"><a href="https://louis-mullerkuhnle.fr/blog/fable-5-ce-que-change-le-premier-modele-mythos"><img src="assets/card-4.svg" width="100%" alt="Dernier article"/></a></td>
-</tr>
-</table>
-<!-- PROJECTS:END -->
+**[Homelab Proxmox](https://github.com/louismullerkuhnle/homelab)**<br>
+Un mini-PC, plus de quinze services en Docker et LXC, des VLAN sur UniFi et un accès distant par Cloudflare Tunnels. Les guides et scripts sont dans le dépôt.
 
-## Supervision
+**[Migration PRTG vers Zabbix](https://louis-mullerkuhnle.fr/projets/migration-prtg-zabbix-3-000-capteurs)**<br>
+Plus de 3 000 capteurs repris sur un serveur Zabbix hébergé dans Azure, avec un proxy interne et une intégration HaloPSA pour les tickets.
 
-Je passe mes journées à surveiller des serveurs, alors mon compte GitHub est supervisé lui aussi : un an de contributions, un statut qui passe en `WARNING` puis en `PROBLEM` quand je n'ai rien poussé depuis trop longtemps, et le journal des derniers événements.
+**[Site Obienhêtre](https://louis-mullerkuhnle.fr/projets/site-internet-obienhetre)**<br>
+Refonte et hébergement du site d'une praticienne bien-être : Next.js, PostgreSQL et Docker, servi depuis mon lab.
 
-<p align="center">
-  <img src="assets/supervision.svg" width="100%" alt="Panneau de supervision de mon activité GitHub"/>
-</p>
+## Outils
 
-## Stack
+- **Systèmes** : Windows Server, Active Directory et GPO, DNS, DHCP, DFS, SCCM, Linux
+- **Supervision** : Zabbix, Grafana, PRTG, SNMP
+- **Virtualisation** : Proxmox, VMware, Docker, LXC, Azure
+- **Sécurité** : EBIOS RM, OSINT, analyse de risques
+- **Scripts** : PowerShell, Bash, Python
 
-<p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Stack technique"/>
-</p>
-
-## Derniers articles
+## Articles
 
 <!-- BLOG:START -->
-- [Fable 5 : ce que change le premier modèle Mythos](https://louis-mullerkuhnle.fr/blog/fable-5-ce-que-change-le-premier-modele-mythos) · <sub>10 juin 2026</sub>
-- [LXC ou VM sur Proxmox : lequel choisir ?](https://louis-mullerkuhnle.fr/blog/lxc-ou-vm-sur-proxmox-lequel-choisir) · <sub>10 juin 2026</sub>
+- [Fable 5 : ce que change le premier modèle Mythos](https://louis-mullerkuhnle.fr/blog/fable-5-ce-que-change-le-premier-modele-mythos), juin 2026
+- [LXC ou VM sur Proxmox : lequel choisir ?](https://louis-mullerkuhnle.fr/blog/lxc-ou-vm-sur-proxmox-lequel-choisir), juin 2026
 <!-- BLOG:END -->
 
----
-
-<!-- UPDATED:START -->
-<sub>Sonde exécutée le 19 déc 2026 par GitHub Actions · tout ce README se régénère seul chaque jour.</sub>
-<!-- UPDATED:END -->
+[CV](https://louis-mullerkuhnle.fr/cv) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/louis-muller-kuhnle-62b72628b) &nbsp;&nbsp; [Me contacter](https://louis-mullerkuhnle.fr/#contact)
