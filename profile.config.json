@@ -1,0 +1,48 @@
+{
+  "login": "louismullerkuhnle",
+  "name": "Louis Muller-Kuhnle",
+  "prompt": "louis@lab:~$ uptime",
+  "location": "Strasbourg (67)",
+  "tagline": "De l'administration d'infrastructure au pilotage des SI.",
+  "roles": [
+    "Systèmes & réseaux",
+    "Supervision Zabbix",
+    "Homelab Proxmox",
+    "Cybersécurité"
+  ],
+  "blog": "https://louis-mullerkuhnle.fr/blog",
+  "site": "https://louis-mullerkuhnle.fr",
+  "featured": [
+    {
+      "repo": "homelab",
+      "title": "Homelab Proxmox",
+      "tag": "self-hosted",
+      "desc": "Infra segmentée sur mini-PC : 15+ services en Docker et LXC, VLAN UniFi, accès par Cloudflare Tunnels.",
+      "lang": "Shell"
+    },
+    {
+      "title": "Migration PRTG → Zabbix",
+      "tag": "3 000+ capteurs",
+      "desc": "Refonte d'une supervision d'entreprise : serveur Azure, proxy interne et intégration HaloPSA ↔ Zabbix.",
+      "lang": "Zabbix",
+      "link": "https://louis-mullerkuhnle.fr/projets/migration-prtg-zabbix-3-000-capteurs"
+    },
+    {
+      "title": "Site Obienhêtre",
+      "tag": "auto-hébergé",
+      "desc": "Refonte et hébergement d'un site vitrine pour une praticienne bien-être : Next.js, PostgreSQL, Docker.",
+      "lang": "Next.js",
+      "link": "https://louis-mullerkuhnle.fr/projets/site-internet-obienhetre"
+    },
+    {
+      "blog": true
+    }
+  ],
+  "stack": [
+    { "group": "Systèmes", "items": ["Windows Server", "AD DS / GPO", "DNS · DHCP", "SCCM", "Linux"] },
+    { "group": "Supervision", "items": ["Zabbix", "Grafana", "PRTG", "SNMP"] },
+    { "group": "Virtualisation", "items": ["Proxmox", "VMware", "Docker", "LXC", "Azure"] },
+    { "group": "Sécurité", "items": ["EBIOS RM", "OSINT", "Analyse de risques", "CyberOps (Cisco)"] },
+    { "group": "Scripting", "items": ["PowerShell", "Bash", "Python"] }
+  ]
+}
