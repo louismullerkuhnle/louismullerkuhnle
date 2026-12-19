@@ -134,7 +134,7 @@ function stats(cal) {
 }
 
 async function hero(data, t) {
-  const W = 900;
+  const W = 720;
   const H = 330;
   const st = stats(data.calendar);
   const L = 4;
@@ -183,8 +183,8 @@ async function hero(data, t) {
     @media (prefers-reduced-motion:reduce){.reveal{animation:none}}
   </style>
   <g font-family="${FONT}">
-    <text x="${L - 2}" y="74" font-size="58" font-weight="600" letter-spacing="-2" fill="${t.text}">${esc(cfg.name)}</text>
-    <text x="${L}" y="112" font-size="21" font-weight="400" letter-spacing="-0.2" fill="${t.muted}">${esc(cfg.role)}, ${esc(cfg.place)}</text>
+    <text x="${L - 2}" y="70" font-size="50" font-weight="600" letter-spacing="-1.6" fill="${t.text}">${esc(cfg.name)}</text>
+    <text x="${L}" y="104" font-size="18" font-weight="400" letter-spacing="-0.1" fill="${t.muted}">${esc(cfg.role)}, ${esc(cfg.place)}</text>
 
     <text x="${R}" y="44" text-anchor="end" font-size="30" font-weight="500" letter-spacing="-0.8" fill="${t.text}">${frNum(st.total)}</text>
     <text x="${R}" y="66" text-anchor="end" font-size="14" fill="${t.muted}">contributions sur 12 mois</text>
@@ -201,13 +201,13 @@ async function hero(data, t) {
 // ---------------------------------------------------------------- cards
 
 async function card({ title, desc, foot }, t) {
-  const W = 440;
-  const H = 156;
-  const titleLines = wrap(title, 19, W - 48, desc ? 1 : 2);
-  const descLines = desc ? wrap(desc, 14, W - 48, 3) : [];
+  const W = 340;
+  const H = 178;
+  const titleLines = wrap(title, 18, W - 44, desc ? 1 : 3);
+  const descLines = desc ? wrap(desc, 14, W - 44, 3) : [];
   const css = await fontFaces([400, 600]);
   let y = 46;
-  let body = titleLines.map((l) => { const s = `<text x="24" y="${y}" font-size="19" font-weight="600" letter-spacing="-0.3" fill="${t.text}">${esc(l)}</text>`; y += 25; return s; }).join('');
+  let body = titleLines.map((l) => { const s = `<text x="24" y="${y}" font-size="18" font-weight="600" letter-spacing="-0.3" fill="${t.text}">${esc(l)}</text>`; y += 25; return s; }).join('');
   y += 2;
   body += descLines.map((l) => { const s = `<text x="24" y="${y}" font-size="14" fill="${t.muted}">${esc(l)}</text>`; y += 20; return s; }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}">
@@ -216,7 +216,7 @@ async function card({ title, desc, foot }, t) {
   <g font-family="${FONT}">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="none" stroke="${t.border}"/>
     ${body}
-    <text x="24" y="${H - 22}" font-size="12.5" fill="${t.muted}">${esc(foot)}</text>
+    <text x="24" y="${H - 22}" font-size="13" fill="${t.muted}">${esc(foot)}</text>
   </g>
 </svg>
 `;
